@@ -1,3 +1,3 @@
 Diagrama de caso de uso
 
-![](https://imgur.com/a/FZ9ZUe0)
+![](https://i.imgur.com/4wlQLgw.png)
