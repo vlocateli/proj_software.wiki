@@ -7,7 +7,7 @@ exemplo de Tema 1. O contexto da solução é na área da saúde.
 
 
 ***
-Objetivos do projeto
+## Objetivos do projeto
 Esse projeto tem como objetivo criar um aplicativo móvel de interação entre um Segurado e o Solicitante. 
 Segurados necessitam saber em quais hospitais, laboratórios, ou profissionais autônomos eles estão 
 acobertados pelo plano. Além disso, não pode ser esperado do Segurado carregar consigo seus exames e 
@@ -24,7 +24,7 @@ e outras que serão descritas no tópico 5.
 ***
 
 ***
-Descrição geral
+## Descrição geral
 O produto trata-se de um aplicativo móvel, que tem como objetivo melhorar a integração e 
 acessibilidade entre a rede credenciada do plano de saúde, e os profissionais atuantes associados à rede. 
 Entre as funcionalidades do aplicativo voltadas ao segurado do plano, prevemos funções como: busca 
