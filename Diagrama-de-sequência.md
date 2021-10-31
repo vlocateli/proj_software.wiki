@@ -1,2 +1,2 @@
 Diagrama de sequência
-![](https://imgur.com/a/RLHUQ6V.png)
+![Diagrama de sequência](https://imgur.com/a/RLHUQ6V.png)
