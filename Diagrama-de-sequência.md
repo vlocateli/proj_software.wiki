@@ -1,4 +1,4 @@
 Diagrama de sequência
 
 
-![](https://imgur.com/a/nq1urwq.jpeg)
+![](https://imgur.com/a/nq1urwq.png)
